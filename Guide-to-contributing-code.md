@@ -17,7 +17,9 @@
 	- Check on [Travis CI - Test and Deploy with Confidence](https://travis-ci.com) and see if build passes.
 	- Review test coverage at codecov.io for the new code
 - If you completed an issue on GitHub, submit a pull request, so that the changes get to be merged to the master branch
+
 ![0FFC5FD2-B8AC-4D9C-A81A-21FFDA04CADB](https://user-images.githubusercontent.com/8374573/70835704-e1146c00-1dcb-11ea-866e-42d12be0d175.png)
+
 	- Informative pull request title/message: add issue number, like `#14`
 	- Xiaoying will merge those pull requests at the weekly meeting
 
